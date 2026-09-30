@@ -78,7 +78,7 @@
 
 ## 📊 GitHub Stats
 
-![Pavalan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Pavalanganesan2368\&show_icons=true\&theme=radical)
+[Pavalan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Pavalanganesan2368\&show_icons=true\&theme=radical)
 
 ---
 
